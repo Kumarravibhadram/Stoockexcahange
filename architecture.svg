@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker>
+    <style>
+      .t{font-size:20px;font-weight:700;fill:#0f172a}
+      .h{font-size:15px;font-weight:700;fill:#fff}
+      .s{font-size:12.5px;fill:#1e293b}
+      .box{stroke-width:1.5;rx:10}
+      .ar{stroke:#475569;stroke-width:2;fill:none;marker-end:url(#a)}
+    </style>
+  </defs>
+  <rect width="1200" height="760" fill="#f8fafc"/>
+  <text x="600" y="38" text-anchor="middle" font-size="26" font-weight="700" fill="#0f172a">RAG Stock Exchange Knowledge Assistant - Architecture</text>
+  <text x="600" y="60" text-anchor="middle" font-size="13" fill="#64748b">Indian stock market learning corpus (10 documents) | Python RAG pipeline</text>
+
+  <!-- Pipeline -->
+  <text x="40" y="100" class="t">Ingestion pipeline</text>
+
+  <rect x="40" y="115" width="190" height="130" class="box" fill="#e0f2fe" stroke="#0284c7"/>
+  <rect x="40" y="115" width="190" height="28" fill="#0284c7" rx="10"/>
+  <text x="135" y="134" text-anchor="middle" class="h">Data sources</text>
+  <text x="55" y="165" class="s">data/ (SMK-001..010)</text>
+  <text x="55" y="185" class="s">5 x PDF, 5 x DOCX</text>
+  <text x="55" y="205" class="s">metadata_manifest.json(l)</text>
+  <text x="55" y="225" class="s">Done</text>
+
+  <rect x="285" y="115" width="190" height="130" class="box" fill="#dcfce7" stroke="#16a34a"/>
+  <rect x="285" y="115" width="190" height="28" fill="#16a34a" rx="10"/>
+  <text x="380" y="134" text-anchor="middle" class="h">1. Document loader</text>
+  <text x="300" y="165" class="s">01_Documentloader.py</text>
+  <text x="300" y="185" class="s">PyPDF2 + python-docx</text>
+  <text x="300" y="205" class="s">load_documents / metadata</text>
+  <text x="300" y="225" class="s">Status: implemented</text>
+
+  <rect x="530" y="115" width="190" height="130" class="box" fill="#dcfce7" stroke="#16a34a"/>
+  <rect x="530" y="115" width="190" height="28" fill="#16a34a" rx="10"/>
+  <text x="625" y="134" text-anchor="middle" class="h">2. Chunking</text>
+  <text x="545" y="165" class="s">02_chunkcing.py</text>
+  <text x="545" y="185" class="s">RecursiveCharacterTextSplitter</text>
+  <text x="545" y="205" class="s">size 1000 / overlap 200</text>
+  <text x="545" y="225" class="s">Status: implemented</text>
+
+  <rect x="775" y="115" width="190" height="130" class="box" fill="#fef9c3" stroke="#ca8a04"/>
+  <rect x="775" y="115" width="190" height="28" fill="#ca8a04" rx="10"/>
+  <text x="870" y="134" text-anchor="middle" class="h">3. Embedding</text>
+  <text x="790" y="165" class="s">03_emebedding.py</text>
+  <text x="790" y="185" class="s">OpenAI</text>
+  <text x="790" y="205" class="s">text-embedding-3-small</text>
+  <text x="790" y="225" class="s">Status: in progress</text>
+
+  <rect x="1010" y="115" width="160" height="130" class="box" fill="#fef9c3" stroke="#ca8a04"/>
+  <rect x="1010" y="115" width="160" height="28" fill="#ca8a04" rx="10"/>
+  <text x="1090" y="134" text-anchor="middle" class="h">4. Vector store</text>
+  <text x="1025" y="165" class="s">04_vectordbstorage.py</text>
+  <text x="1025" y="185" class="s">ChromaDB (.chroma_db)</text>
+  <text x="1025" y="225" class="s">Status: planned</text>
+
+  <path class="ar" d="M230,180 H283"/>
+  <path class="ar" d="M475,180 H528"/>
+  <path class="ar" d="M720,180 H773"/>
+  <path class="ar" d="M965,180 H1008"/>
+
+  <!-- Query -->
+  <text x="40" y="310" class="t">Query pipeline</text>
+
+  <rect x="40" y="325" width="190" height="110" class="box" fill="#f3e8ff" stroke="#9333ea"/>
+  <rect x="40" y="325" width="190" height="28" fill="#9333ea" rx="10"/>
+  <text x="135" y="344" text-anchor="middle" class="h">User question</text>
+  <text x="55" y="378" class="s">Investor query about</text>
+  <text x="55" y="398" class="s">shares, NSE/BSE, tax...</text>
+
+  <rect x="285" y="325" width="190" height="110" class="box" fill="#fef9c3" stroke="#ca8a04"/>
+  <rect x="285" y="325" width="190" height="28" fill="#ca8a04" rx="10"/>
+  <text x="380" y="344" text-anchor="middle" class="h">Query embedding</text>
+  <text x="300" y="378" class="s">Same OpenAI embedding</text>
+  <text x="300" y="398" class="s">model as ingestion</text>
+
+  <rect x="530" y="325" width="190" height="110" class="box" fill="#fef9c3" stroke="#ca8a04"/>
+  <rect x="530" y="325" width="190" height="28" fill="#ca8a04" rx="10"/>
+  <text x="625" y="344" text-anchor="middle" class="h">5. Retriever</text>
+  <text x="545" y="378" class="s">retriverl.py</text>
+  <text x="545" y="398" class="s">Top-k similarity search</text>
+  <text x="545" y="418" class="s">Status: planned</text>
+
+  <rect x="775" y="325" width="190" height="110" class="box" fill="#fee2e2" stroke="#dc2626"/>
+  <rect x="775" y="325" width="190" height="110" class="box" fill="none"/>
+  <rect x="775" y="325" width="190" height="28" fill="#dc2626" rx="10"/>
+  <text x="870" y="344" text-anchor="middle" class="h">6. LLM generation</text>
+  <text x="790" y="378" class="s">OpenAI gpt-4o-mini</text>
+  <text x="790" y="398" class="s">Context-grounded answer</text>
+  <text x="790" y="418" class="s">with source citations</text>
+
+  <rect x="1010" y="325" width="160" height="110" class="box" fill="#f3e8ff" stroke="#9333ea"/>
+  <rect x="1010" y="325" width="160" height="28" fill="#9333ea" rx="10"/>
+  <text x="1090" y="344" text-anchor="middle" class="h">Answer</text>
+  <text x="1025" y="378" class="s">Response + document</text>
+  <text x="1025" y="398" class="s">IDs as evidence</text>
+
+  <path class="ar" d="M230,380 H283"/>
+  <path class="ar" d="M475,380 H528"/>
+  <path class="ar" d="M720,380 H773"/>
+  <path class="ar" d="M965,380 H1008"/>
+  <path class="ar" d="M1090,245 V300 H625 V323" stroke-dasharray="6 4"/>
+  <text x="860" y="294" font-size="12" fill="#64748b">vectors + metadata queried</text>
+
+  <!-- Config -->
+  <rect x="40" y="470" width="1130" height="60" class="box" fill="#e2e8f0" stroke="#64748b"/>
+  <text x="55" y="495" font-size="14" font-weight="700" fill="#0f172a">config.py / .env</text>
+  <text x="55" y="516" class="s">OPENAI_API_KEY | EMBEDDING_MODEL | OPENAI_CHAT_MODEL | CHROMA_PATH | CHUNK_SIZE | CHUNK_OVERLAP (loaded via python-dotenv)</text>
+
+  <!-- Tech stack -->
+  <text x="40" y="575" class="t">Tech stack</text>
+  <g font-size="13" font-weight="600" fill="#fff" text-anchor="middle">
+    <rect x="40" y="590" width="150" height="40" rx="20" fill="#3776ab"/><text x="115" y="615">Python 3.13</text>
+    <rect x="205" y="590" width="150" height="40" rx="20" fill="#16a34a"/><text x="280" y="615">PyPDF2</text>
+    <rect x="370" y="590" width="150" height="40" rx="20" fill="#16a34a"/><text x="445" y="615">python-docx</text>
+    <rect x="535" y="590" width="150" height="40" rx="20" fill="#0f766e"/><text x="610" y="615">LangChain</text>
+    <rect x="700" y="590" width="190" height="40" rx="20" fill="#0f766e"/><text x="795" y="615">langchain-text-splitters</text>
+    <rect x="905" y="590" width="120" height="40" rx="20" fill="#475569"/><text x="965" y="615">tiktoken</text>
+    <rect x="1040" y="590" width="130" height="40" rx="20" fill="#111827"/><text x="1105" y="615">OpenAI API</text>
+    <rect x="40" y="645" width="150" height="40" rx="20" fill="#ea580c"/><text x="115" y="670">ChromaDB</text>
+    <rect x="205" y="645" width="150" height="40" rx="20" fill="#475569"/><text x="280" y="670">python-dotenv</text>
+    <rect x="370" y="645" width="150" height="40" rx="20" fill="#475569"/><text x="445" y="670">venv (conda)</text>
+    <rect x="535" y="645" width="150" height="40" rx="20" fill="#0284c7"/><text x="610" y="670">VS Code</text>
+  </g>
+  <text x="40" y="725" font-size="12" fill="#64748b">Legend: green = implemented, yellow = in progress / planned, red = generation layer, purple = user-facing.</text>
+</svg>

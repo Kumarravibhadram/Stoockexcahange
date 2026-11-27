@@ -1,0 +1,52 @@
+{
+  "name": "expat",
+  "version": "2.10.0",
+  "build": "hd7fb8db_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "subdir": "win-64",
+  "fn": "expat-2.10.0-hd7fb8db_0.conda",
+  "md5": "925e41dcefd3304eeb1de7be9cde2206",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/expat-2.10.0-hd7fb8db_0.conda",
+  "sha256": "45ba3122ebb25dacb28db890fc931241c57a2228fb570fc18dd7156bdb6b5daa",
+  "depends": [
+    "libexpat 2.10.0 hd7fb8db_0",
+    "ucrt >=10.0.20348.0",
+    "vc >=14.3,<15",
+    "vc14_runtime >=14.44.35208"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1793730253000,
+  "size": 32927,
+  "requested_spec": "None",
+  "package_tarball_full_path": "C:\\Users\\Ravikumar\\anaconda3\\pkgs\\expat-2.10.0-hd7fb8db_0.conda",
+  "extracted_package_dir": "C:\\Users\\Ravikumar\\anaconda3\\pkgs\\expat-2.10.0-hd7fb8db_0",
+  "files": [
+    "Library/bin/xmlwf.exe",
+    "Library/share/man/man1/xmlwf.1"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "Library/bin/xmlwf.exe",
+        "path_type": "hardlink",
+        "sha256": "d3371255e5ed8a0cc4e9618946aaeb37b52be459e28a71a54e00db6e32305aab",
+        "size_in_bytes": 48968,
+        "sha256_in_prefix": "d3371255e5ed8a0cc4e9618946aaeb37b52be459e28a71a54e00db6e32305aab"
+      },
+      {
+        "_path": "Library/share/man/man1/xmlwf.1",
+        "path_type": "hardlink",
+        "sha256": "ca11436f3770de25db9fef27ceb3d4efe4a06720486d71aa00008201307d2e58",
+        "size_in_bytes": 11514,
+        "sha256_in_prefix": "ca11436f3770de25db9fef27ceb3d4efe4a06720486d71aa00008201307d2e58"
+      }
+    ]
+  },
+  "link": {
+    "source": "C:\\Users\\Ravikumar\\anaconda3\\pkgs\\expat-2.10.0-hd7fb8db_0",
+    "type": 1
+  }
+}

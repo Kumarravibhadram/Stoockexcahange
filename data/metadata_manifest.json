@@ -1,0 +1,459 @@
+[
+  {
+    "document_id": "SMK-001",
+    "title": "Stock Market Fundamentals for Beginners",
+    "file_name": "SMK-001_stock_market_fundamentals_for_beginners.pdf",
+    "file_type": "pdf",
+    "category": "foundations",
+    "tags": [
+      "stock market",
+      "equity",
+      "shares",
+      "primary market",
+      "secondary market",
+      "investing",
+      "NSE",
+      "BSE"
+    ],
+    "summary": "Introduces the purpose and structure of a stock market, how shares represent ownership, how companies raise capital, and how investors participate.",
+    "language": "en",
+    "region": "IN",
+    "version": "1.0",
+    "character_count": 9546,
+    "source_type": "synthetic_educational_content",
+    "created_for": "RAG learning and indexing practice",
+    "suggested_chunking": {
+      "strategy": "recursive_character_or_token",
+      "chunk_size": 700,
+      "chunk_overlap": 100,
+      "split_on": [
+        "heading",
+        "paragraph"
+      ],
+      "preserve_metadata": true
+    },
+    "suggested_metadata_fields": [
+      "document_id",
+      "title",
+      "category",
+      "tags",
+      "section",
+      "language",
+      "region",
+      "version",
+      "source_type"
+    ]
+  },
+  {
+    "document_id": "SMK-002",
+    "title": "Understanding Shares, NSE, BSE and Market Indices",
+    "file_name": "SMK-002_understanding_shares_nse_bse_and_market_indices.pdf",
+    "file_type": "pdf",
+    "category": "market_structure",
+    "tags": [
+      "shares",
+      "NSE",
+      "BSE",
+      "indices",
+      "Nifty 50",
+      "Sensex",
+      "market capitalisation",
+      "orders",
+      "liquidity"
+    ],
+    "summary": "Explains share types, exchange operations, indices, market capitalisation, order books, liquidity, and price discovery in the Indian market.",
+    "language": "en",
+    "region": "IN",
+    "version": "1.0",
+    "character_count": 8739,
+    "source_type": "synthetic_educational_content",
+    "created_for": "RAG learning and indexing practice",
+    "suggested_chunking": {
+      "strategy": "recursive_character_or_token",
+      "chunk_size": 700,
+      "chunk_overlap": 100,
+      "split_on": [
+        "heading",
+        "paragraph"
+      ],
+      "preserve_metadata": true
+    },
+    "suggested_metadata_fields": [
+      "document_id",
+      "title",
+      "category",
+      "tags",
+      "section",
+      "language",
+      "region",
+      "version",
+      "source_type"
+    ]
+  },
+  {
+    "document_id": "SMK-003",
+    "title": "Investment Strategies and Safe Investing Principles",
+    "file_name": "SMK-003_investment_strategies_and_safe_investing_principles.pdf",
+    "file_type": "pdf",
+    "category": "investing_strategy",
+    "tags": [
+      "safe investing",
+      "risk tolerance",
+      "time horizon",
+      "diversification",
+      "SIP",
+      "lump sum",
+      "asset allocation",
+      "fraud prevention"
+    ],
+    "summary": "Provides a practical framework for goal-based investing, risk assessment, diversification, systematic investing, and avoiding misleading promises.",
+    "language": "en",
+    "region": "IN",
+    "version": "1.0",
+    "character_count": 8608,
+    "source_type": "synthetic_educational_content",
+    "created_for": "RAG learning and indexing practice",
+    "suggested_chunking": {
+      "strategy": "recursive_character_or_token",
+      "chunk_size": 700,
+      "chunk_overlap": 100,
+      "split_on": [
+        "heading",
+        "paragraph"
+      ],
+      "preserve_metadata": true
+    },
+    "suggested_metadata_fields": [
+      "document_id",
+      "title",
+      "category",
+      "tags",
+      "section",
+      "language",
+      "region",
+      "version",
+      "source_type"
+    ]
+  },
+  {
+    "document_id": "SMK-004",
+    "title": "Fundamental Analysis and Financial Statements",
+    "file_name": "SMK-004_fundamental_analysis_and_financial_statements.pdf",
+    "file_type": "pdf",
+    "category": "analysis",
+    "tags": [
+      "fundamental analysis",
+      "balance sheet",
+      "income statement",
+      "cash flow",
+      "EPS",
+      "P/E",
+      "ROE",
+      "debt",
+      "valuation"
+    ],
+    "summary": "Teaches how to read financial statements and assess business quality, profitability, cash generation, debt, governance, and valuation.",
+    "language": "en",
+    "region": "IN",
+    "version": "1.0",
+    "character_count": 8502,
+    "source_type": "synthetic_educational_content",
+    "created_for": "RAG learning and indexing practice",
+    "suggested_chunking": {
+      "strategy": "recursive_character_or_token",
+      "chunk_size": 700,
+      "chunk_overlap": 100,
+      "split_on": [
+        "heading",
+        "paragraph"
+      ],
+      "preserve_metadata": true
+    },
+    "suggested_metadata_fields": [
+      "document_id",
+      "title",
+      "category",
+      "tags",
+      "section",
+      "language",
+      "region",
+      "version",
+      "source_type"
+    ]
+  },
+  {
+    "document_id": "SMK-005",
+    "title": "Risk Management and Investor Protection in India",
+    "file_name": "SMK-005_risk_management_and_investor_protection_in_india.pdf",
+    "file_type": "pdf",
+    "category": "risk_and_compliance",
+    "tags": [
+      "risk management",
+      "SEBI",
+      "investor protection",
+      "fraud",
+      "cybersecurity",
+      "market risk",
+      "liquidity risk",
+      "diversification"
+    ],
+    "summary": "Explains investment risks, practical controls, investor rights, official information sources, and how to respond to suspected fraud.",
+    "language": "en",
+    "region": "IN",
+    "version": "1.0",
+    "character_count": 8296,
+    "source_type": "synthetic_educational_content",
+    "created_for": "RAG learning and indexing practice",
+    "suggested_chunking": {
+      "strategy": "recursive_character_or_token",
+      "chunk_size": 700,
+      "chunk_overlap": 100,
+      "split_on": [
+        "heading",
+        "paragraph"
+      ],
+      "preserve_metadata": true
+    },
+    "suggested_metadata_fields": [
+      "document_id",
+      "title",
+      "category",
+      "tags",
+      "section",
+      "language",
+      "region",
+      "version",
+      "source_type"
+    ]
+  },
+  {
+    "document_id": "SMK-006",
+    "title": "Mutual Funds, ETFs and Index Investing",
+    "file_name": "SMK-006_mutual_funds_etfs_and_index_investing.docx",
+    "file_type": "docx",
+    "category": "investment_products",
+    "tags": [
+      "mutual funds",
+      "ETF",
+      "index fund",
+      "NAV",
+      "expense ratio",
+      "tracking error",
+      "SIP",
+      "riskometer",
+      "fund factsheet"
+    ],
+    "summary": "Explains mutual fund structures, active and passive funds, ETFs, NAV, expenses, tracking, fund documents, and selection considerations.",
+    "language": "en",
+    "region": "IN",
+    "version": "1.0",
+    "character_count": 8575,
+    "source_type": "synthetic_educational_content",
+    "created_for": "RAG learning and indexing practice",
+    "suggested_chunking": {
+      "strategy": "recursive_character_or_token",
+      "chunk_size": 700,
+      "chunk_overlap": 100,
+      "split_on": [
+        "heading",
+        "paragraph"
+      ],
+      "preserve_metadata": true
+    },
+    "suggested_metadata_fields": [
+      "document_id",
+      "title",
+      "category",
+      "tags",
+      "section",
+      "language",
+      "region",
+      "version",
+      "source_type"
+    ]
+  },
+  {
+    "document_id": "SMK-007",
+    "title": "Technical Analysis and Stock Charts",
+    "file_name": "SMK-007_technical_analysis_and_stock_charts.docx",
+    "file_type": "docx",
+    "category": "market_analysis",
+    "tags": [
+      "technical analysis",
+      "candlestick",
+      "support",
+      "resistance",
+      "moving average",
+      "RSI",
+      "MACD",
+      "volume",
+      "chart patterns"
+    ],
+    "summary": "Introduces chart types, price and volume interpretation, common indicators, limitations, and risk-aware use of technical analysis.",
+    "language": "en",
+    "region": "IN",
+    "version": "1.0",
+    "character_count": 7491,
+    "source_type": "synthetic_educational_content",
+    "created_for": "RAG learning and indexing practice",
+    "suggested_chunking": {
+      "strategy": "recursive_character_or_token",
+      "chunk_size": 700,
+      "chunk_overlap": 100,
+      "split_on": [
+        "heading",
+        "paragraph"
+      ],
+      "preserve_metadata": true
+    },
+    "suggested_metadata_fields": [
+      "document_id",
+      "title",
+      "category",
+      "tags",
+      "section",
+      "language",
+      "region",
+      "version",
+      "source_type"
+    ]
+  },
+  {
+    "document_id": "SMK-008",
+    "title": "Portfolio Management and Asset Allocation",
+    "file_name": "SMK-008_portfolio_management_and_asset_allocation.docx",
+    "file_type": "docx",
+    "category": "portfolio_management",
+    "tags": [
+      "portfolio management",
+      "asset allocation",
+      "rebalancing",
+      "correlation",
+      "diversification",
+      "risk profile",
+      "drawdown",
+      "benchmark"
+    ],
+    "summary": "Explains portfolio construction, asset allocation, diversification, correlation, rebalancing, monitoring, and performance measurement.",
+    "language": "en",
+    "region": "IN",
+    "version": "1.0",
+    "character_count": 8053,
+    "source_type": "synthetic_educational_content",
+    "created_for": "RAG learning and indexing practice",
+    "suggested_chunking": {
+      "strategy": "recursive_character_or_token",
+      "chunk_size": 700,
+      "chunk_overlap": 100,
+      "split_on": [
+        "heading",
+        "paragraph"
+      ],
+      "preserve_metadata": true
+    },
+    "suggested_metadata_fields": [
+      "document_id",
+      "title",
+      "category",
+      "tags",
+      "section",
+      "language",
+      "region",
+      "version",
+      "source_type"
+    ]
+  },
+  {
+    "document_id": "SMK-009",
+    "title": "Trading, Investing and Common Investor Mistakes",
+    "file_name": "SMK-009_trading_investing_and_common_investor_mistakes.docx",
+    "file_type": "docx",
+    "category": "behaviour_and_trading",
+    "tags": [
+      "trading",
+      "investing",
+      "intraday",
+      "delivery",
+      "F&O",
+      "leverage",
+      "behavioural finance",
+      "trading journal",
+      "risk"
+    ],
+    "summary": "Compares investing and trading, explains common order and product risks, and outlines disciplined learning and behavioural safeguards.",
+    "language": "en",
+    "region": "IN",
+    "version": "1.0",
+    "character_count": 8182,
+    "source_type": "synthetic_educational_content",
+    "created_for": "RAG learning and indexing practice",
+    "suggested_chunking": {
+      "strategy": "recursive_character_or_token",
+      "chunk_size": 700,
+      "chunk_overlap": 100,
+      "split_on": [
+        "heading",
+        "paragraph"
+      ],
+      "preserve_metadata": true
+    },
+    "suggested_metadata_fields": [
+      "document_id",
+      "title",
+      "category",
+      "tags",
+      "section",
+      "language",
+      "region",
+      "version",
+      "source_type"
+    ]
+  },
+  {
+    "document_id": "SMK-010",
+    "title": "Taxation, Demat Accounts and Regulatory Framework in India",
+    "file_name": "SMK-010_taxation_demat_accounts_and_regulatory_framework_in_india.docx",
+    "file_type": "docx",
+    "category": "india_operations_tax",
+    "tags": [
+      "demat",
+      "trading account",
+      "PAN",
+      "KYC",
+      "SEBI",
+      "taxation",
+      "capital gains",
+      "STT",
+      "corporate actions",
+      "investor grievance"
+    ],
+    "summary": "Explains account infrastructure, KYC concepts, settlement records, common tax concepts, and the importance of current official rules.",
+    "language": "en",
+    "region": "IN",
+    "version": "1.0",
+    "character_count": 8361,
+    "source_type": "synthetic_educational_content",
+    "created_for": "RAG learning and indexing practice",
+    "suggested_chunking": {
+      "strategy": "recursive_character_or_token",
+      "chunk_size": 700,
+      "chunk_overlap": 100,
+      "split_on": [
+        "heading",
+        "paragraph"
+      ],
+      "preserve_metadata": true
+    },
+    "suggested_metadata_fields": [
+      "document_id",
+      "title",
+      "category",
+      "tags",
+      "section",
+      "language",
+      "region",
+      "version",
+      "source_type"
+    ]
+  }
+]
